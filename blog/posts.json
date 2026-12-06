@@ -81,5 +81,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "are men's canvas arch support slippers worth it",
+    "title": "Are Men's Canvas Arch Support Slippers Worth It? Guide",
+    "description": "Are men's canvas arch support slippers worth it? See likely causes of foot discomfort at home, quick checks, fixes by cause, and when to stop.",
+    "file": "are-men-s-canvas-arch-support-slippers-worth-it.html",
+    "date": "2026-12-06",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.39
   }
 ]
