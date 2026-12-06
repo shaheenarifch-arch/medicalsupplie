@@ -30,7 +30,11 @@ jobs:
               s = old.sub("", s)
               if "chambelli.getservices.ai/widget.js" not in s and not skip.search(rel):
                   m = re.search(r"<main[^>]*>\n?", s)
-                  if m and not bottom.search(rel):
+                  a = s.rfind("</article>")
+                  if m and "site-shell" in m.group() and a > m.end():
+                      # Grid layout: inside the article card, not as a grid column.
+                      s = s[:a] + tag + s[a:]
+                  elif m and not bottom.search(rel):
                       s = s[:m.end()] + tag + s[m.end():]
                   else:
                       i = s.lower().rfind("</body>")
