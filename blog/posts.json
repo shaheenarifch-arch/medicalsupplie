@@ -95,5 +95,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.39
+  },
+  {
+    "keyword": "cameo smart cupper bundle buying tips",
+    "title": "Cameo Smart Cupper Bundle Buying Tips: A Caregiver Guide",
+    "description": "Cameo smart cupper bundle buying tips for caregivers: learn what bundles include, how to compare REVO listings, and what to verify before you order.",
+    "file": "cameo-smart-cupper-bundle-buying-tips.html",
+    "date": "2026-12-10",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.59,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.79
   }
 ]
