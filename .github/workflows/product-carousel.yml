@@ -45,6 +45,40 @@ jobs:
                   changed += 1
           print("pages updated:", changed)
           PY
+      - name: Add the Powered by GetServices.ai badge to every page
+        run: |
+          python3 - <<'PY'
+          # Adds the "Powered by GetServices.ai" badge to every page (inside the footer, or
+          # at the bottom of the page if there is no footer). Safe to run again: pages that
+          # already have the badge are skipped. Help: https://getservices.ai/
+          import pathlib, re
+          MARK = "<!-- gs-powered-by -->"
+          BADGE = (MARK +
+           '<div class="gs-powered-by" style="display:flex;justify-content:center;align-items:center;width:100%;grid-column:1/-1;clear:both;box-sizing:border-box;padding:18px 12px 8px;margin:0">'
+           '<a href="https://getservices.ai/" target="_blank" rel="noopener" aria-label="Powered by GetServices.ai" title="Powered by GetServices.ai" '
+           'style="display:inline-flex;align-items:center;gap:10px;padding:8px 16px;background:#fff;border:1px solid #2563EB;border-radius:10px;'
+           'color:#2563EB;font:500 15px/1.2 system-ui,-apple-system,\'Segoe UI\',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:none;width:auto;max-width:100%">'
+           '<img src="https://getservices.ai/airo-assets/images/logo/favicon" alt="" width="20" height="20" loading="lazy" decoding="async" '
+           'style="width:20px;height:20px;min-width:20px;border-radius:4px;margin:0;padding:0;display:block;border:0">'
+           '<span style="color:#2563EB;font:inherit;white-space:nowrap">Powered by <b style="font-weight:700;color:#2563EB">GetServices.ai</b></span></a></div>')
+          skip = re.compile(r"(^|/)google[0-9a-f]+\.html$", re.I)
+          changed = 0
+          for p in pathlib.Path(".").rglob("*.html"):
+              if any(part.startswith(".") or part == "node_modules" for part in p.parts) or skip.search(p.as_posix()):
+                  continue
+              s = p.read_text(encoding="utf-8", errors="ignore")
+              low = s.lower()
+              if MARK in s or "<body" not in low or "http-equiv=\"refresh\"" in low:
+                  continue
+              i = low.rfind("</footer>")
+              if i < 0:
+                  i = low.rfind("</body>")
+              if i < 0:
+                  continue
+              p.write_text(s[:i] + BADGE + "\n" + s[i:], encoding="utf-8")
+              changed += 1
+          print("pages updated:", changed)
+          PY
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
