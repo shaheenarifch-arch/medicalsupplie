@@ -109,5 +109,19 @@
     "google_quality_passed": false,
     "eeat_score": 100,
     "seo_aeo_score": 8.79
+  },
+  {
+    "keyword": "what comes in the REVO Smart Cupper bundle",
+    "title": "What Comes in the REVO Smart Cupper Bundle: A Buyer's Guide",
+    "description": "Learn what comes in the REVO Smart Cupper bundle, how the REVO (Revomadic) listings differ, and what to verify first before you buy for home use.",
+    "file": "what-comes-in-the-revo-smart-cupper-bundle.html",
+    "date": "2026-12-13",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.71,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.43
   }
 ]
