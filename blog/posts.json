@@ -123,5 +123,19 @@
     "google_quality_passed": false,
     "eeat_score": 100,
     "seo_aeo_score": 8.43
+  },
+  {
+    "keyword": "how to store nitrile gloves at home",
+    "title": "How to Store Nitrile Gloves at Home: A Caregiver's Guide",
+    "description": "Learn how to store nitrile gloves at home to keep them clean, dry and ready for caregiving, with simple steps, safety checks and troubleshooting tips.",
+    "file": "how-to-store-nitrile-gloves-at-home.html",
+    "date": "2026-12-14",
+    "archetype": "how_to",
+    "archetype_confidence": 0.94,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
