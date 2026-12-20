@@ -1,6 +1,6 @@
 {
   "_help": "Amazon Associates picks. Each product needs a name, category and either an 'asin' (links to amazon.com/dp/ASIN) or a 'search' phrase (links to an Amazon search). The tag is added to every link automatically. Amazon rules: do not add prices or Amazon product images by hand (they must come from the Product Advertising API), so cards show an icon and a 'Check price' button. Help: https://affiliate-program.amazon.com/help/operating/policies",
-  "tag": "get786-20",
+  "tag": "medicalsupplie-20",
   "title": "Amazon picks for home health",
   "kicker": "Amazon picks",
   "tagline": "Everyday medical supplies we'd buy on Amazon: PPE, first aid, home monitoring and daily-living aids. Tap a card to see today's price and reviews on Amazon.",
