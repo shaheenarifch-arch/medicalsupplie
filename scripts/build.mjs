@@ -451,6 +451,7 @@ function homePage() {
     ${feed.partners.map((p) => `<a class="cat" href="${catalogs.includes(p.id) ? catalogPath(p.id) : '#partner-' + p.id}"><span class="ic">${catIcon[p.category] || icon.heart}</span>${esc(p.category)}</a>`).join('\n    ')}
   </div>
 </section>
+${read('src/amazon-section.html')}
 
 <section class="section" id="shop" aria-labelledby="shop-title">
   <div class="container">
