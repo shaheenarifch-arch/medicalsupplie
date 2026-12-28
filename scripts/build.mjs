@@ -471,7 +471,7 @@ ${amazonSection()}
     <div class="featured-band partner" id="partner-${featured.id}">
       <div class="partner-head">
         <div><h3>${esc(featured.name)} <span class="chip">★ Featured · ${esc(featured.category)}</span></h3><p>${esc(featured.tagline)}</p></div>
-        <div class="partner-actions"><a class="btn btn-ghost btn-sm" href="/guides/telehealth-weight-loss-what-to-expect.html">How telehealth works</a><a class="btn btn-primary btn-sm" style="background:#fff;color:var(--teal-900)" href="${attr(featured.url)}" target="_blank" rel="${rel(featured.affiliate)}">${esc(featured.cta)} ${icon.ext}</a></div>
+        <div class="partner-actions">${featured.category === 'Telehealth' ? '<a class="btn btn-ghost btn-sm" href="/guides/telehealth-weight-loss-what-to-expect.html">How telehealth works</a>' : ''}<a class="btn btn-primary btn-sm" style="background:#fff;color:var(--teal-900)" href="${attr(featured.url)}" target="_blank" rel="${rel(featured.affiliate)}">${esc(featured.cta)} ${icon.ext}</a></div>
       </div>
       ${feedItems(featured.id).length
         ? carousel(mixed(feedItems(featured.id), 30).map(feedCard), `${featured.name}: 30 popular treatments`, 'car-' + featured.id) +

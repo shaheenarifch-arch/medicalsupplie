@@ -164,7 +164,7 @@ const raw = [
     short: 'Telehealth: what to expect',
     category: 'Telehealth',
     date: '2026-09-29',
-    partners: ['fullscopemd'],
+    partners: [],
     image: 'fullscopemd-telehealth.jpg',
     description: 'How online weight-management and hormone therapy programs work, who GLP-1 medications are approved for, costs and questions to ask before you sign up.',
     quick: 'A reputable telehealth program starts with an <strong>online intake and a visit with a licensed U.S. clinician</strong>, may require lab work, and includes regular follow-ups. Prescription weight-loss medicines like GLP-1s are FDA-approved for adults with a BMI of 30+, or 27+ with a weight-related condition. <strong>Your clinician decides</strong> whether they\'re right for you.',
@@ -195,9 +195,7 @@ const raw = [
 <li>Can I use insurance, HSA or FSA funds?</li>
 <li>How do I reach a clinician about side effects, and how quickly?</li>
 </ul>
-<div class="callout">Telehealth is for non-emergency care. For chest pain, trouble breathing, severe allergic reactions or other emergencies, call 911.</div>
-<h2>Our pick</h2>
-<p><strong>FullScopeMD</strong> offers U.S. telehealth patient support for medical weight management, a branded GLP-1 program, hormone therapy and acute care, with eligibility decided by licensed clinicians.</p>`,
+<div class="callout">Telehealth is for non-emergency care. For chest pain, trouble breathing, severe allergic reactions or other emergencies, call 911.</div>`,
     faqs: [
       { q: 'Who qualifies for GLP-1 weight-loss medication?', a: 'FDA labeling covers adults with a BMI of 30 or more, or 27 or more with a weight-related condition. A licensed clinician must decide whether it\'s safe and appropriate for you.' },
       { q: 'Is online weight-loss treatment legitimate?', a: 'It can be, if care is provided by licensed clinicians who review your history, order labs when needed, prescribe FDA-approved medicines through licensed pharmacies and provide follow-up.' },

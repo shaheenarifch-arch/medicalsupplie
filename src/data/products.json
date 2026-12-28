@@ -2,17 +2,6 @@
   "_help": "Product feed. Each partner has a shop link; each product has its own link (defaults to the partner link). Set affiliate:false for plain (non-affiliate) links. Images go in /images and are optimised automatically by the build.",
   "partners": [
     {
-      "id": "fullscopemd",
-      "name": "FullScopeMD",
-      "domain": "fullscopemd.com",
-      "category": "Telehealth",
-      "tagline": "U.S. telehealth with licensed clinicians: weight care, hormone therapy and everyday acute care from home.",
-      "url": "https://www.awin1.com/cread.php?awinmid=130233&awinaffid=3067297",
-      "affiliate": true,
-      "featured": true,
-      "cta": "Visit FullScopeMD"
-    },
-    {
       "id": "brookwood-med",
       "name": "Brookwood Med",
       "domain": "brookwoodmed.com",
@@ -74,37 +63,6 @@
     }
   ],
   "products": [
-    {
-      "partner": "fullscopemd",
-      "name": "U.S. Telehealth Patient Support",
-      "image": "fullscopemd-telehealth.jpg",
-      "badge": "Featured",
-      "blurb": "Video visits with licensed U.S. clinicians, without the waiting room."
-    },
-    {
-      "partner": "fullscopemd",
-      "name": "Branded GLP-1 Medications Program",
-      "image": "fullscopemd-glp1.jpg",
-      "blurb": "Clinician-led weight program; eligibility is decided by your provider."
-    },
-    {
-      "partner": "fullscopemd",
-      "name": "Hormone Therapy Patient Support",
-      "image": "fullscopemd-hormone.jpg",
-      "blurb": "Consultations, labs guidance and ongoing follow-up from home."
-    },
-    {
-      "partner": "fullscopemd",
-      "name": "Medical Weight Management",
-      "image": "fullscopemd-weight.jpg",
-      "blurb": "Personalised plans with regular clinician check-ins."
-    },
-    {
-      "partner": "fullscopemd",
-      "name": "Wellness Therapy & Acute Care",
-      "image": "fullscopemd-wellness.jpg",
-      "blurb": "Everyday concerns handled online by U.S.-licensed providers."
-    },
     {
       "partner": "brookwood-med",
       "name": "KN95 CE Certified 5-Ply White",
@@ -213,26 +171,6 @@
     }
   ],
   "banners": [
-    {
-      "partner": "fullscopemd",
-      "href": "https://www.awin1.com/cread.php?s=4896831&v=130233&q=615511&r=3067297",
-      "img": "https://www.awin1.com/cshow.php?s=4896831&v=130233&q=615511&r=3067297"
-    },
-    {
-      "partner": "fullscopemd",
-      "href": "https://www.awin1.com/cread.php?s=4896838&v=130233&q=615515&r=3067297",
-      "img": "https://www.awin1.com/cshow.php?s=4896838&v=130233&q=615515&r=3067297"
-    },
-    {
-      "partner": "fullscopemd",
-      "href": "https://www.awin1.com/cread.php?s=4896833&v=130233&q=615513&r=3067297",
-      "img": "https://www.awin1.com/cshow.php?s=4896833&v=130233&q=615513&r=3067297"
-    },
-    {
-      "partner": "fullscopemd",
-      "href": "https://www.awin1.com/cread.php?s=4896839&v=130233&q=615516&r=3067297",
-      "img": "https://www.awin1.com/cshow.php?s=4896839&v=130233&q=615516&r=3067297"
-    },
     {
       "partner": "finitex",
       "href": "https://www.awin1.com/cread.php?s=4022681&v=117741&q=528186&r=3067297",
