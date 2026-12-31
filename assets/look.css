@@ -1,0 +1,49 @@
+/* MedicalSupplie shared look: fonts, colors, header, footer and inner pages. Linked on every page by tools/apply_look.py.
+   Help: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties */
+@font-face{font-family:Schibsted;src:url(/assets/fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(/assets/fonts/publicsans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--teal-900:#0c2b30;--teal-800:#0a4a4a;--teal-700:#0b5f5c;--teal-600:#0b5f5c;--teal-500:#0f7a75;--teal-400:#3a9a94;--teal-200:#b9d3d0;--teal-100:#dbe8e6;--teal-50:#eef4f3;--ink:#10262b;--ink-2:#33494e;--text:#10262b;--muted:#51666b;--line:#d5e0de;--bg:#fff;--card:#fff;--bg-soft:#eef4f3;--soft:#eef4f3;--accent:#0b5f5c;--accent-text:#0b5f5c;--accent2:#0b5f5c;--accent-fg:#fff;--radius:10px;--radius-sm:8px;--shadow:none;--shadow-lg:0 14px 34px rgba(16,38,43,.12);--max:1280px;--font:"Public Sans",system-ui,sans-serif;--font-body:var(--font);--font-heading:Schibsted,system-ui,sans-serif}
+body{background:#fff;color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-heading);color:var(--ink);letter-spacing:-.02em;text-wrap:balance}
+h1{font-weight:700}h2{font-weight:700}h3{font-weight:650}
+:focus-visible{outline:3px solid #1b7fd4;outline-offset:3px}
+/* header */
+.mh{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:20px;min-height:68px;padding:0 clamp(16px,3.4vw,52px);background:#fff;border:0;border-bottom:1px solid var(--line)}
+.mh .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 20px/1 var(--font-heading);letter-spacing:-.02em;padding:10px 0}.mh .brand svg{width:34px;height:34px}.mh .brand b{color:var(--teal-700);font-weight:700}
+.mh nav{display:flex;gap:2px;margin-left:auto}.mh nav a,.mh details a{color:var(--ink);text-decoration:none;font-size:16px;font-weight:550;padding:12px 13px;border-radius:7px}.mh nav a:hover,.mh details a:hover{background:var(--teal-50)}
+.mh details{display:none;margin-left:auto;position:relative}.mh summary{list-style:none;cursor:pointer;font-weight:650;padding:11px 17px;border:1px solid var(--ink);border-radius:7px}.mh summary::-webkit-details-marker{display:none}
+.mh details div{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:240px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow-lg)}
+@media(max-width:960px){.mh nav{display:none}.mh details{display:block}}
+/* pages built on site.css */
+.btn{border-radius:8px;box-shadow:none!important;font-weight:650}.btn-primary{background:var(--teal-700)}.btn-primary:hover{background:var(--teal-900)}
+.kicker,.card-partner,.pcard-tag,.chip{letter-spacing:0!important;text-transform:none!important;font-size:.92rem!important;font-weight:600!important}
+.chip{border-radius:6px;background:var(--teal-50);border:0}
+.page-hero{background:var(--teal-50);border:0;padding:44px 0 46px}.page-hero h1{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.06;max-width:20ch}
+.card,.post-card,.pcard,.prop,.faq details{border-radius:10px;box-shadow:none!important}.card:hover,.post-card:hover,.pcard:hover{transform:none;border-color:var(--teal-700)}
+.card-media{background:#fff}.card-media img{object-fit:contain}.badge{border-radius:6px;box-shadow:none;background:var(--teal-50);font-weight:650}
+.newsletter{background:var(--teal-900);border-radius:12px}.newsletter::after{display:none}.nl-form input[type=email]{border-radius:8px}.nl-form .btn{background:#fff;color:var(--ink)}.nl-form .btn:hover{background:var(--teal-100);color:var(--ink)}
+.section.soft{border:0}.featured-band{background:var(--teal-900);border-radius:12px}
+.car-btn{border-radius:8px;box-shadow:none;border-color:var(--ink)}
+.site-footer{margin-top:0;background:var(--teal-900);color:#c5d8d6}.site-footer h3,.site-footer h4{letter-spacing:0;text-transform:none;font-size:1rem}.site-footer a{color:#e4f0ee}.footer-top{max-width:var(--max)}
+main>.section:last-child{padding-bottom:64px}
+/* pages built by the blog bot */
+.site-shell{padding-top:34px}.site-shell>.article-card,.article-card{border:0;border-radius:0;box-shadow:none;padding:0;background:none}
+.site-shell .article-card>h1{font-size:clamp(34px,4.8vw,56px);line-height:1.06;letter-spacing:-.025em;max-width:22ch}
+main article p,main article li{max-width:74ch}.site-shell h2{font-size:clamp(25px,3vw,33px);letter-spacing:-.02em}
+.hero-image{border-radius:10px!important;box-shadow:none!important;background:var(--teal-50)!important}
+main .toc,main article aside{border-radius:10px}main .gv-tag{background:var(--teal-50);color:var(--teal-700)}
+section:has(> h2[id^="quick-answer"]){background:var(--teal-50);border:0;border-radius:10px;padding:8px 24px 14px}
+#quick-answer,#at-a-glance,#how-to-choose,#limitations-and-checks,#bottom-line{color:var(--ink)}
+.fs-footer{margin-top:56px!important;padding:36px clamp(16px,3.4vw,52px) 20px!important;background:var(--teal-900);color:#dce9e7;border:0!important}.fs-footer a{color:#fff}
+.fs-nl button{background:#fff!important;color:var(--ink)!important;border-radius:8px!important}.fs-consent,.fs-disclosure{opacity:1!important;font-size:14px!important}
+.gs-powered-by a{color:#2563EB!important}
+/* Shop Amazon row */
+#amazon-picks{max-width:none;margin:0;padding:clamp(44px,5.4vw,76px) clamp(16px,3.4vw,52px);border:0;border-radius:0}
+#amazon-picks h2{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.06}#amazon-picks .amz-card,#amazon-picks .amz-card .amz-img{border-radius:9px}#amazon-picks .amz-best,#amazon-picks .amz-card a.amz-buy{border-radius:8px;font-weight:700}
+#amazon-picks .amz-note{font-size:14px;max-width:100ch}.amzc-arrow{border-radius:8px}
+@media(max-width:700px){body{font-size:16.5px}.site-shell{padding:22px 16px 40px}#amazon-picks{margin:0;padding:40px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.tele-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}.tele-grid li{margin:0 0 10px}@media(max-width:760px){.tele-grid{grid-template-columns:1fr}}
+.quick-answer{border:0}.quick-answer>strong{letter-spacing:0;text-transform:none;font-size:1rem}.quick-answer p strong{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0}
+main article img,main img{max-width:100%}
+@media(max-width:700px){main table{display:block;max-width:100%;overflow-x:auto}}
