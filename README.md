@@ -4,6 +4,8 @@ Static site (GitHub Pages) for MedicalSupplie, an independent buying guide to me
 
 The HTML in the repo root, `guides/`, `blog/` and `shop/` is **generated**. Edit the files in `src/` and rebuild.
 
+> **New look (Dec 31, 2026):** the live pages have moved on from `src/`. The home page is edited directly in `index.html`, the shared look is `assets/look.css`, and `tools/apply_look.py` gives it to every page. Do not run `node scripts/build.mjs` over the live pages: it brings back the old design and old prices.
+
 ## Update the site
 
 ```bash

@@ -79,6 +79,8 @@ jobs:
               changed += 1
           print("pages updated:", changed)
           PY
+      - name: Give new pages the shared MedicalSupplie look
+        run: python3 tools/apply_look.py
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
