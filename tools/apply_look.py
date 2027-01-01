@@ -2,7 +2,7 @@
 Safe to run again. Runs in .github/workflows/product-carousel.yml, so new blog posts get it too.
 Help: https://docs.github.com/actions"""
 import pathlib, re
-CSS = '<link rel="stylesheet" href="/assets/look.css?v=1">'
+CSS = '<link rel="stylesheet" href="/assets/look.css?v=2">'
 L = [("/#care", "Who you care for"), ("/#needs", "Shop by need"), ("/shop/online-care.html", "Online care"),
      ("/guides/", "Guides"), ("/blog/", "Blog"), ("/about.html", "About")]
 links = "".join(f'<a href="{h}">{t}</a>' for h, t in L)
