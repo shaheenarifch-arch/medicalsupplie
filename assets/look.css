@@ -1,7 +1,7 @@
 /* MedicalSupplie shared look: fonts, colors, header, footer and inner pages. Linked on every page by tools/apply_look.py.
    Help: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties */
-@font-face{font-family:Schibsted;src:url(/assets/fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:"Public Sans";src:url(/assets/fonts/publicsans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Schibsted;src:url(/assets/fonts/schibsted.woff2?v=2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(/assets/fonts/publicsans.woff2?v=2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--teal-900:#0c2b30;--teal-800:#0a4a4a;--teal-700:#0b5f5c;--teal-600:#0b5f5c;--teal-500:#0f7a75;--teal-400:#3a9a94;--teal-200:#b9d3d0;--teal-100:#dbe8e6;--teal-50:#eef4f3;--ink:#10262b;--ink-2:#33494e;--text:#10262b;--muted:#51666b;--line:#d5e0de;--bg:#fff;--card:#fff;--bg-soft:#eef4f3;--soft:#eef4f3;--accent:#0b5f5c;--accent-text:#0b5f5c;--accent2:#0b5f5c;--accent-fg:#fff;--radius:10px;--radius-sm:8px;--shadow:none;--shadow-lg:0 14px 34px rgba(16,38,43,.12);--max:1280px;--font:"Public Sans",system-ui,sans-serif;--font-body:var(--font);--font-heading:Schibsted,system-ui,sans-serif}
 body{background:#fff;color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;overflow-x:hidden}
 h1,h2,h3{font-family:var(--font-heading);color:var(--ink);letter-spacing:-.02em;text-wrap:balance}
